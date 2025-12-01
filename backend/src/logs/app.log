@@ -1,0 +1,222 @@
+2025-09-15 14:21:55 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-15 14:21:55 [INFO]: 🌐 Environment: undefined
+2025-09-15 14:21:55 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:13:44 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:13:44 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:13:44 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:13:50 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:13:52 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:13:53 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:13:53 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:13:53 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:13:53 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:14:03 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:14:03 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:14:03 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:15:02 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:15:02 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:15:02 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:15:36 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:15:38 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:17:34 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:17:34 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:17:34 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:18:02 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:19:02 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:19:02 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:19:06 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:19:09 [ERROR]: Error: The CORS policy for this site does not allow access from the specified Origin.
+    at origin (/home/farrukh-naveed/Desktop/code/Section8/backend/src/server.js:62:23)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:219:13
+    at optionsCallback (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:199:9)
+    at corsMiddleware (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/cors/lib/index.js:204:7)
+    at Layer.handle [as handle_request] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express/lib/router/index.js:280:10)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/express-rate-limit/dist/index.cjs:659:7
+2025-09-16 10:20:39 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:20:39 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:20:39 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:20:47 [ERROR]: Error: secretOrPrivateKey must have a value
+    at module.exports [as sign] (/home/farrukh-naveed/Desktop/code/Section8/backend/node_modules/jsonwebtoken/sign.js:111:20)
+    at /home/farrukh-naveed/Desktop/code/Section8/backend/src/routes/auth.js:64:23
+2025-09-16 10:21:52 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-09-16 10:21:52 [INFO]: 🌐 Environment: undefined
+2025-09-16 10:21:52 [INFO]: 🔒 CORS Origin: undefined
+2025-09-16 10:21:52 [INFO]: 🔑 JWT Secret: Not found - using fallback
+2025-09-16 10:21:58 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 10:21:58 [INFO]: User admin logged in successfully
+2025-09-16 10:21:58 [INFO]: New WebSocket connection established
+2025-09-16 10:28:40 [WARN]: Emergency stop triggered by admin admin, stopped 0 attacks
+2025-09-16 10:36:05 [INFO]: WebSocket connection closed
+2025-09-16 10:37:37 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 10:37:37 [INFO]: User admin logged in successfully
+2025-09-16 10:37:37 [INFO]: New WebSocket connection established
+2025-09-16 10:39:05 [INFO]: WebSocket connection closed
+2025-09-16 10:39:22 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 10:39:22 [INFO]: User admin logged in successfully
+2025-09-16 10:39:22 [INFO]: New WebSocket connection established
+2025-09-16 10:42:11 [WARN]: Emergency stop triggered by admin admin, stopped 0 attacks
+2025-09-16 10:47:14 [INFO]: WebSocket connection closed
+2025-09-16 10:47:25 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 10:47:25 [INFO]: User admin logged in successfully
+2025-09-16 10:47:25 [INFO]: New WebSocket connection established
+2025-09-16 10:47:51 [INFO]: WebSocket connection closed
+2025-09-16 11:19:24 [WARN]: Failed login attempt for username: admin - invalid password
+2025-09-16 11:19:33 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 11:19:33 [INFO]: User admin logged in successfully
+2025-09-16 11:19:33 [INFO]: New WebSocket connection established
+2025-09-16 13:06:33 [INFO]: WebSocket connection closed
+2025-09-16 14:07:00 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 14:07:00 [INFO]: User admin logged in successfully
+2025-09-16 14:07:00 [INFO]: New WebSocket connection established
+2025-09-16 14:07:21 [INFO]: WebSocket connection closed
+2025-09-16 14:07:28 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 14:07:28 [INFO]: User admin logged in successfully
+2025-09-16 14:07:28 [INFO]: New WebSocket connection established
+2025-09-16 14:07:30 [INFO]: WebSocket connection closed
+2025-09-16 14:07:36 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-09-16 14:07:36 [INFO]: User admin logged in successfully
+2025-09-16 14:07:36 [INFO]: New WebSocket connection established
+2025-09-16 15:27:41 [WARN]: Emergency stop triggered by admin admin, stopped 0 attacks
+2025-09-16 15:47:21 [INFO]: WebSocket connection closed
+2025-10-21 14:59:21 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-10-21 14:59:21 [INFO]: 🌐 Environment: undefined
+2025-10-21 14:59:21 [INFO]: 🔒 CORS Origin: undefined
+2025-10-21 14:59:21 [INFO]: 🔑 JWT Secret: Not found - using fallback
+2025-10-21 14:59:59 [WARN]: Failed login attempt for username: admin - invalid password
+2025-10-21 15:00:14 [WARN]: Failed login attempt for username: admin - invalid password
+2025-10-21 15:00:46 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-10-21 15:00:46 [INFO]: User admin logged in successfully
+2025-10-21 15:00:46 [INFO]: New WebSocket connection established
+2025-10-21 15:10:27 [INFO]: WebSocket connection closed
+2025-10-24 15:12:27 [INFO]: 🚀 Section8 Backend Server running on port 3001
+2025-10-24 15:12:27 [INFO]: 🌐 Environment: undefined
+2025-10-24 15:12:27 [INFO]: 🔒 CORS Origin: undefined
+2025-10-24 15:12:27 [INFO]: 🔑 JWT Secret: Not found - using fallback
+2025-10-24 15:13:46 [WARN]: JWT_SECRET environment variable not set, using fallback secret
+2025-10-24 15:13:46 [INFO]: User admin logged in successfully
+2025-10-24 15:13:46 [INFO]: New WebSocket connection established
+2025-10-24 15:16:58 [INFO]: WebSocket connection closed
